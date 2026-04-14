@@ -1,0 +1,6 @@
+{
+  "name": "InsureAI: Advanced Claim Prediction & Fraud Detection",
+  "description": "A production-grade insurance analytics platform featuring ML-powered claim estimation, real-time fraud detection, and SHAP-driven explainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
